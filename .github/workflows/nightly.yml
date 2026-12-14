@@ -22,7 +22,7 @@ jobs:
       actions: read
       attestations: write
       id-token: write
-    uses: storytold/craft-common-actions/.github/workflows/nightly-unsigned.yml@fc7124a1defa96813aee060031dc8b4d2afa3652
+    uses: storytold/craft-common-actions/.github/workflows/nightly-unsigned.yml@58402f962727a199738cc04d2903f5ceeb03d1b0
     with:
       tooling-revision: fc7124a1defa96813aee060031dc8b4d2afa3652
       app-name: photocraft
